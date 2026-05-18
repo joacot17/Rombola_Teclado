@@ -141,7 +141,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300060, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &40125588 stripped
@@ -173,9 +173,53 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300010, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
+--- !u!1 &77142885
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 77142887}
+  - component: {fileID: 77142886}
+  m_Layer: 0
+  m_Name: KeyboardManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &77142886
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 77142885}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fa0206e3779ec840b8ada590808cdd1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  keys: []
+--- !u!4 &77142887
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 77142885}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -7.7329264, y: 2.3108687, z: 1.9442873}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 3
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &115792953
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -262,7 +306,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300040, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &134386721 stripped
@@ -294,7 +338,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300062, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &170076733
@@ -395,7 +439,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300026, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &361273608 stripped
@@ -427,7 +471,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300054, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &419125124 stripped
@@ -459,7 +503,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300030, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &521109953 stripped
@@ -503,7 +547,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300000, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &530545121 stripped
@@ -535,7 +579,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300046, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &534669902
@@ -613,8 +657,8 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 534669902}
-  m_LocalRotation: {x: 0.0048583597, y: 0.78236145, z: -0.6227759, w: 0.0061030984}
-  m_LocalPosition: {x: -8.640725, y: 17.100517, z: 0.593781}
+  m_LocalRotation: {x: 0.0013027934, y: 0.9624659, z: -0.27136052, w: 0.0046207174}
+  m_LocalPosition: {x: -7.847256, y: 9.605098, z: 13.851097}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
@@ -649,7 +693,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300034, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &723131033 stripped
@@ -681,7 +725,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300028, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &926079645 stripped
@@ -713,7 +757,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300022, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &996851854 stripped
@@ -745,7 +789,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300006, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &1086609127 stripped
@@ -777,7 +821,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300002, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &1109782486 stripped
@@ -809,7 +853,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300048, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &1118350453 stripped
@@ -841,7 +885,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300038, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &1267188455 stripped
@@ -873,7 +917,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300012, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &1268441958 stripped
@@ -905,7 +949,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300014, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &1292520869 stripped
@@ -937,7 +981,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300008, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &1419260622 stripped
@@ -969,7 +1013,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300016, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &1512173736 stripped
@@ -1001,7 +1045,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300042, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &1544152383 stripped
@@ -1033,7 +1077,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300024, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &1578367288 stripped
@@ -1065,7 +1109,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300058, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &1589579930 stripped
@@ -1097,7 +1141,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300018, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &1646131338 stripped
@@ -1129,7 +1173,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300064, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &1687243339 stripped
@@ -1161,7 +1205,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300020, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &1706633430 stripped
@@ -1193,7 +1237,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300004, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &1745603483 stripped
@@ -1213,7 +1257,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300044, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &1777965513 stripped
@@ -1245,7 +1289,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300050, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &1894607384 stripped
@@ -1277,7 +1321,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300056, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &2008065616 stripped
@@ -1309,7 +1353,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300052, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &2030642387 stripped
@@ -1341,7 +1385,7 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300032, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}
 --- !u!1 &2128666167 stripped
@@ -1373,6 +1417,6 @@ MeshCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 14
   m_Mesh: {fileID: 4300036, guid: b2f33e6f6303d8b4abc3e200c371da9b, type: 3}

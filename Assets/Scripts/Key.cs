@@ -17,7 +17,7 @@ public class Key : MonoBehaviour
     {
         if(pressed){
             transform.Translate(0,pressedOffset,0);
+            pressed = false;
         }
     }
-    void OnMouseExit
 }
